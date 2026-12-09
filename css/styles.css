@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: rgb(15, 23, 32);
+  --color-surface: rgb(26, 37, 53);
+  --color-footer: rgb(19, 29, 42);
+  --color-accent: rgb(255, 179, 71);
+  --color-text: rgb(255, 255, 255);
+  --color-on-accent: rgb(15, 23, 32);
+  --color-error: rgb(255, 107, 107);
+  --color-muted: rgb(148, 163, 184);
+
+  --font-titulo: "Fraunces", serif;
+  --font-texto: "Plus Jakarta Sans", sans-serif;
+}
