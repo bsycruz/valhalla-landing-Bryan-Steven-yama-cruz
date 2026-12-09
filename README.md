@@ -1,4 +1,4 @@
-# * PROYECTO Valhalla *
+# *PROYECTO Valhalla*
 
 ## NOMBRE : BRYAN STEVEN YAMA CRUZ
 ## CLAN : TURING
