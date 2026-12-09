@@ -20,7 +20,7 @@ valhalla-landing-<Bryan>-<Yama>/
 # Tecnologia
 
 
-* **HTML5:** Estructura semántica de la página (`<section>`, `<details>`, `<summary>`, `<aside>`, `<article>`,) y atributos de accesibilidad (`aria-labelledby`, `aria-hidden`, `sr-only`).
+* **HTML5:** Estructura semántica de la página (`<section>`, `<details>`, `<summary>`, `<aside>`, `<article>`,) y atributos de accesibilidad (`aria-labelledby`, `aria-hidden`, `sr-only`). 
 * **CSS3 (`css/styles.css`):** Definición de variables y tokens de diseño mediante `@theme` (colores, tipografías y radios de borde) junto con estilos complementarios.
 * **Tailwind CSS:** Maquetación responsiva en grid y flexbox, estados interactivos y utilidades como `grid`, `md:grid-cols-2`, `rounded-pill`, `rounded-card`, `group-open:rotate-45` y `group-has-[#s1:checked]:...`.
 * **Google Fonts (`Inter`):** Tipografía principal declarada en `--font-sans: "Inter", sans-serif`.
