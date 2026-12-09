@@ -72,3 +72,4 @@ Respuesta:
 <span class="material-symbols-outlined inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-pill bg-accent text-[18px] leading-none text-on-accent transition-transform duration-200 group-open:rotate-45" aria-hidden="true">
   close_small
 </span>
+
